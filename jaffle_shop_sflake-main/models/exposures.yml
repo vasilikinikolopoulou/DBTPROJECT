@@ -1,0 +1,69 @@
+version: 2
+
+exposures:
+  - name: Monthlyordercounts
+    label: Monthly order counts
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/Monthlyordercounts
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
+  - name: MonthlyAOV
+    label: Monthly AOV
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/MonthlyAOV
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
+  - name: Newcustomerspermonth
+    label: New customers per month
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/Newcustomerspermonth
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
+  - name: Topcustomersbytotalspend
+    label: Top customers by total spend
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/Topcustomersbytotalspend
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
+  - name: Monthovermonthgrowth
+    label: Month over month growth
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/Month-over-monthgrowthrates
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
+  - name: Bestperformingdaysweeks
+    label: Best performing days weeks
+    type: dashboard
+    url: https://us-east-1.online.tableau.com/#/site/collibra_technology_partnerships/views/jaffleshopsflake/Bestperformingdaysweeks
+    description: ''
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
+    owner:
+      name: unknown
+      email: unknown
